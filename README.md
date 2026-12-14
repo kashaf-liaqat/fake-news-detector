@@ -28,10 +28,10 @@ A text classifier that separates fake/hyperpartisan articles from mainstream wir
 - A plausible story written informally was rated fake with 97.7% confidence.
 
 ### Test 1: invented story in formal wire style, rated REAL
-![Moon base test](images/moon_base.png)
+![Moon base test](Images/moon_base.png)
 
 ### Test 2: plausible story in informal style, rated FAKE
-![Bridge test](images/bridge.png)
+![Bridge test](Images/bridge.png)
 
 ## Limitations
 
